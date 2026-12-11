@@ -1,8 +1,8 @@
 packages:
-  - apps/*
-  - packages/*
+    - apps/*
+    - packages/*
 allowBuilds:
-  esbuild: true
-  lefthook: true
+    esbuild: true
+    lefthook: true
 onlyBuiltDependencies:
-  - lefthook
+    - lefthook
